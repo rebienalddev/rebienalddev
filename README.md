@@ -1,6 +1,6 @@
 # Rebienald Khei Carpio
 
-**Web & Software Developer | AI Integration | IT Student**
+**Web & Software Developer | Web Dev | Mobile App Dev | Windows App Dev | Discord Bot Dev | AI Integration | IT Student**
 
 I'm an IT student at Cavite State University with 5 years of experience building websites, web applications, mobile apps, Discord bots, and AI-powered systems. I focus on developing practical solutions using modern technologies.
 
