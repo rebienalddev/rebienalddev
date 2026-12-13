@@ -2,7 +2,7 @@
 
 **Web & Software Developer | AI Integration | IT Student**
 
-I'm an IT student at Cavite State University with 4+ years of experience building websites, web applications, mobile apps, Discord bots, and AI-powered systems. I focus on developing practical solutions using modern technologies.
+I'm an IT student at Cavite State University with 5 years of experience building websites, web applications, mobile apps, Discord bots, and AI-powered systems. I focus on developing practical solutions using modern technologies.
 
 ### 🛠️ Tools & Technologies
 
@@ -15,9 +15,9 @@ I'm an IT student at Cavite State University with 4+ years of experience buildin
 
 ### 💼 Experience
 
-- 4+ years of development experience.
+- 5 years of development experience.
 - Built 10+ projects using different technology stacks.
-- Full-stack development using MVC architecture.
+- Full-stack development.
 - AI and LLM API integration.
 - Database design, automation, and system development.
 
@@ -37,13 +37,6 @@ I'm an IT student at Cavite State University with 4+ years of experience buildin
 | Local LLM Document-Aware AI Platform | Self-hosted AI using Ollama |
 | Discord Subscription Gatekeeper | Automated subscription and role management |
 
-### 🏆 Achievements
-
-- Best in Capstone Project
-- Best in System Development
-- 3rd Place, Web Development & Design
-- TechTalk Resource Speaker
-- With Honors, Senior High School
 
 ### 📬 Contact
 
@@ -52,6 +45,4 @@ I'm an IT student at Cavite State University with 4+ years of experience buildin
 - **LinkedIn:** [Rebienald Khei Carpio](https://www.linkedin.com/in/rebienald-khei-carpio-229208416/)
 - **Email:** rebienaldev@gmail.com
 
----
 
-*"Never doubt Reb."*
